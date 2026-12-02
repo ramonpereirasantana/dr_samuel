@@ -1,0 +1,421 @@
+/* Reading hierarchy and interaction states for the existing visual identity. */
+:root {
+  --section-title: clamp(38px, 3.6vw, 52px);
+  --section-subtitle: clamp(26px, 2.3vw, 32px);
+  --reading-size: 17px;
+  --gold-ink: #8c652a;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 50%;
+  color: #fff;
+  background: #128c4a;
+  box-shadow: 0 6px 22px rgba(7, 23, 34, .24);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.whatsapp-float img {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0) invert(1);
+}
+
+.whatsapp-float:hover {
+  background: #0d723b;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px var(--cream-2);
+}
+
+h2,
+.integrative-heading h2,
+.hypnosis-heading h2,
+.booking h2 {
+  font-size: var(--section-title);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.section {
+  padding-block: 96px;
+}
+
+.care-areas,
+.faq {
+  padding-top: 0;
+}
+
+.lead,
+.story-block p,
+.bio p,
+.clinical-row p,
+.pediatric-intro,
+.pediatric-card p,
+.method-line p,
+.score p,
+.location-main p,
+.faq-answer p,
+.integrative-intro,
+.integrative-chapter p,
+.hypnosis-intro,
+.disclosure-content p {
+  font-size: var(--reading-size);
+  line-height: 1.75;
+}
+
+.story-block strong {
+  font-size: clamp(28px, 2.7vw, 38px);
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+}
+
+.clinical-row h3,
+.pediatric-card h3,
+.method-line h3,
+.integrative-chapter h3 {
+  font-size: var(--section-subtitle);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.clinical-ribbon-inner p {
+  font-size: clamp(26px, 2.5vw, 36px);
+  line-height: 1.18;
+}
+
+.care-caption b {
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.1;
+}
+
+.care-caption span {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.quote p {
+  font-size: clamp(24px, 2.1vw, 30px);
+  line-height: 1.25;
+}
+
+.method-line {
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 24px;
+  padding-block: 30px;
+}
+
+.method-line span {
+  font-size: 44px;
+  line-height: 1;
+}
+
+.dark-section .lead,
+.method-line p {
+  color: #c3cbc9;
+}
+
+.integrative-chapter .ortho-procedure {
+  font-size: 15px;
+}
+
+.integrative-chapter .clinical-context {
+  font-size: 14px;
+}
+
+.eyebrow,
+.clinical-ribbon-inner strong,
+.clinical-row > span,
+.pediatric-card > span,
+.contact-partner-kicker {
+  color: var(--gold-ink);
+}
+
+.dark-section .eyebrow,
+.location-main .eyebrow,
+.booking .eyebrow {
+  color: var(--gold-2);
+}
+
+/* A regular disclosure contains navigation links, without application-menu roles. */
+.nav-services {
+  position: relative;
+}
+
+.nav-services > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 11px 13px;
+  border-radius: 999px;
+  color: rgba(248, 241, 229, 0.9);
+  cursor: pointer;
+  list-style: none;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.nav-services > summary::-webkit-details-marker,
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.nav-services > summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.nav-services[open] > summary,
+.nav-services > summary:hover {
+  background: rgba(248, 241, 229, 0.09);
+}
+
+.nav-services[open] > summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.services-panel {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: -12px;
+  width: 278px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--cream-2);
+  box-shadow: 0 18px 48px rgba(7, 23, 34, 0.2);
+}
+
+.nav .services-panel a {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  border-radius: 10px;
+  color: var(--navy);
+  line-height: 1.5;
+}
+
+.nav .services-panel a:hover {
+  color: var(--navy);
+  background: #eee4d4;
+}
+
+.nav > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.nav > .nav-booking {
+  display: none;
+}
+
+.service-booking {
+  margin-top: 28px;
+}
+
+.pediatric-action {
+  margin-top: 36px;
+  text-align: center;
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 3px solid #8c652a;
+  outline-offset: 4px;
+}
+
+.header :where(a, button, summary):focus-visible,
+.dark-section :where(a, button, summary):focus-visible,
+.hypnosis-section :where(a, button, summary):focus-visible {
+  outline-color: var(--gold-2);
+}
+
+.header .services-panel a:focus-visible {
+  outline-color: var(--navy);
+  outline-offset: -3px;
+}
+
+.faq-question {
+  list-style: none;
+  font-size: clamp(24px, 2.1vw, 30px);
+  line-height: 1.2;
+}
+
+.faq-answer {
+  max-height: none;
+  overflow: visible;
+  transition: none;
+}
+
+.faq-item[open] .faq-question i {
+  transform: rotate(45deg);
+}
+
+.form-guidance {
+  margin: 0 0 22px;
+  color: #53616a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.form label,
+.clinical-fields legend {
+  color: #384852;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.form label span,
+.clinical-fields legend span {
+  font-weight: 400;
+}
+
+.clinical-fields {
+  min-width: 0;
+  margin: 0;
+  padding: 18px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.clinical-fields legend {
+  padding: 0 12px 0 0;
+  font-weight: 700;
+}
+
+.clinical-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+}
+
+@media (min-width: 1051px) {
+  .hero h1 {
+    font-size: clamp(60px, 4.6vw, 72px);
+    line-height: 1.06;
+  }
+
+  .hero-text,
+  .booking-heading > p {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  .header {
+    gap: 14px;
+  }
+
+  .nav > a,
+  .nav-services > summary {
+    padding-inline: 11px;
+  }
+}
+
+@media (min-width: 1700px) and (max-height: 750px) {
+  .hero h1 {
+    font-size: 68px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .nav {
+    max-height: calc(100svh - 124px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-items: stretch;
+  }
+
+  .nav-services > summary {
+    justify-content: space-between;
+    color: var(--navy);
+  }
+
+  .nav > .nav-booking {
+    display: inline-flex;
+    margin-top: 12px;
+    color: var(--navy);
+    background: linear-gradient(135deg, var(--gold-2), var(--gold));
+  }
+
+  .services-panel {
+    position: static;
+    width: auto;
+    margin: 4px 0 10px 12px;
+    padding: 0 0 0 8px;
+    border: 0;
+    border-left: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .header .nav :where(a, summary):focus-visible {
+    outline-color: var(--navy);
+    outline-offset: -3px;
+  }
+}
+
+@media (max-width: 680px) {
+  .whatsapp-float {
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    width: 56px;
+    height: 56px;
+  }
+
+  .footer-inner {
+    padding-right: 72px;
+  }
+
+  :root {
+    --section-title: clamp(34px, 9vw, 42px);
+    --section-subtitle: clamp(26px, 7vw, 30px);
+    --reading-size: 16px;
+  }
+
+  .section {
+    padding-block: 72px;
+  }
+
+  .care-areas,
+  .faq {
+    padding-top: 0;
+  }
+
+  .method-line {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .method-line span {
+    font-size: 34px;
+  }
+
+  .clinical-fields-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

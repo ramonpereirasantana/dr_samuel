@@ -1,0 +1,21 @@
+{
+  "provider": "Built-in image_gen",
+  "created": "2026-11-21",
+  "purpose": "Illustrative website photography, not documentary clinical evidence.",
+  "assets": [
+    {
+      "file": "biocheck-atendimento.webp",
+      "size": [1122, 1402],
+      "attempts": 1,
+      "reference": "User-provided BioCheck PRO screenshots for device geometry; portrait for clinician build and skin tone only, with face excluded.",
+      "prompt": "Use case: photorealistic-natural. Create one premium editorial clinical photograph for the Dr Samuel Henrique integrative care website. Input references: the three phone screenshots are PRODUCT GEOMETRY references for the BioCheck PRO black and chrome handheld optical scanner; the man's portrait is only a supporting reference for clinician build and skin tone, do not show or reproduce his face. Scene: elegant real Brazilian consulting room, warm ivory linen, deep navy sleeve, natural soft window daylight, subtle beige background. Close-up, intimate clinical moment: seated adult female patient's forearm supported on an ivory chair, her open palm up, male practitioner gently supports her hand with one hand and places the BioCheck probe on the inner wrist/base of palm using his other hand, exactly like the application reference. Scanner has the reference's compact curved asymmetric black body, shiny silver chrome upper wave, round black button on top near rounded front, small short sensor below touching wrist, cable trails subtly away. Scientifically restrained realistic treatment scene, anatomically correct hands, correct fingers, believable grip and sensor contact. Crop all faces out, focus on device, hands and wrist. Vertical 4:5 editorial composition, large detailed device in central third, enough wider room context around the hands, warm cinematic but honest light, photoreal texture and natural skin detail. No text, no labels, no watermark, no logos, no scientific graphics, no glowing lasers, no syringes, no white futuristic machines. This is an illustrative generated treatment photo, not a clinical result or evidence."
+    },
+    {
+      "file": "hipnose-clinica.webp",
+      "size": [1672, 941],
+      "attempts": 1,
+      "reference": "New scene consistent with the existing site's navy, cream and warm photographic direction.",
+      "prompt": "Use case: photorealistic-natural. Create one landscape 16:9 premium editorial photograph for the clinical hypnosis section of a Brazilian osteopath's website. Realistic calm consultation room with ivory boucle reclining armchair, warm wood, sheer curtain, warm soft window light, understated navy fabric. An adult Brazilian woman around 40, dressed in an ivory blouse, seated comfortably in the armchair on the RIGHT HALF of the frame, eyes gently closed, natural relaxed expression, hands resting in her lap, modest everyday clothing. On far left foreground only the subtly blurred navy suit shoulder and partial hand of the male clinician seated and listening. Do not show his face, no touching, no swinging watch or pendulum, no stage hypnosis. The LEFT THIRD is darker soft out-of-focus navy shoulder and shadowed room, unobtrusive, suitable for text overlay in the website but do not generate any text. Show a reassuring normal therapeutic conversation/relaxation moment, professional and warm, not spa glamour or miracle healing. Camera at seated eye level, wide environmental composition, photojournalistic natural skin texture, anatomically correct hands, refined magazine photography. Ivory and beige highlights with deep navy shadows consistent with a warm clinical brand. No logos, no labels, no text, no watermark, no mystical glow, no brain graphics. A generated illustrative photo, not documentary evidence."
+    }
+  ]
+}

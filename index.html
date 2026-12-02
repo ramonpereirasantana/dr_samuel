@@ -7,6 +7,10 @@
 <title>Dr. Samuel Henrique — Osteopatia em Maringá</title>
 <meta name="description" content="Osteopatia integrativa em Maringá/PR com Dr. Samuel Henrique. Avaliação global para dores persistentes, coluna, mobilidade e osteopatia pediátrica." />
 <meta name="theme-color" content="#071722" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+<link rel="preload" as="image" href="hero-consultorio.png" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,7 +23,7 @@
     a { color: inherit; text-decoration: none; }
     button, input, select, textarea { font: inherit; }
     ::selection { color: var(--cream); background: var(--navy); }
-    .page { overflow: hidden; }
+    .page { overflow: clip; }
     .header { position: fixed; z-index: 80; top: 18px; left: 50%; width: var(--container); min-height: 68px; padding: 10px 10px 10px 14px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; transform: translateX(-50%); border: 1px solid rgba(248, 241, 229, .2); border-radius: 999px; color: var(--cream); background: rgba(7, 23, 34, .82); backdrop-filter: blur(22px); box-shadow: 0 22px 90px rgba(7, 23, 34, .28); }
     .brand { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
     .brand-icon { width: 46px; height: 46px; overflow: hidden; border-radius: 16px; padding: 3px; background: var(--navy); border: 1px solid rgba(224, 189, 118, .36); }
@@ -38,23 +42,9 @@
     .btn-outline { color: var(--navy); border-color: rgba(7, 23, 34, .16); background: rgba(255, 250, 241, .44); }
     .menu { display: none; width: 44px; height: 44px; border: 0; border-radius: 50%; color: var(--navy); background: var(--gold-2); }
     .menu span { display: block; width: 18px; height: 2px; margin: 4px auto; background: currentColor; transition: transform .25s var(--ease), opacity .25s ease; }
-    .hero { position: relative; min-height: 100svh; padding: 140px 0 88px; display: grid; align-items: end; color: var(--cream); background: radial-gradient(circle at 78% 24%, rgba(198, 154, 75, .18), transparent 28vw), linear-gradient(135deg, #06131d 0%, var(--navy) 48%, #0b2432 100%); }
-    .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .15; background-image: linear-gradient(rgba(248,241,229,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(248,241,229,.09) 1px, transparent 1px); background-size: 44px 44px; mask-image: linear-gradient(to bottom, black, transparent 88%); }
-    .hero-inner { position: relative; z-index: 1; width: var(--container); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(390px, .98fr); gap: 58px; align-items: end; }
     .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold-2); font-size: 12px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
     .eyebrow::before { content: ""; width: 42px; height: 1px; background: currentColor; } h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; } h1 { max-width: 760px; margin-top: 24px; font-size: clamp(56px, 7.6vw, 114px); line-height: .86; letter-spacing: -.055em; } h1 span { color: var(--gold-2); }
-    .hero-text { max-width: 640px; margin: 28px 0 0; color: rgba(248, 241, 229, .73); font-size: clamp(17px, 1.35vw, 21px); line-height: 1.7; letter-spacing: -.02em; }
-    .hero-actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-proof { margin-top: 58px; max-width: 760px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-light); }
-    .hero-proof div { padding: 22px 22px 0 0; }
-    .hero-proof b { display: block; color: var(--cream); font-family: var(--serif); font-size: clamp(34px, 3.5vw, 58px); font-weight: 400; line-height: .9; }
-    .hero-proof span { display: block; margin-top: 8px; color: rgba(248, 241, 229, .56); font-size: 12px; font-weight: 800; line-height: 1.4; letter-spacing: .08em; text-transform: uppercase; }
-    .hero-media { position: relative; min-height: 640px; }
-    .photo-frame { position: absolute; right: 0; bottom: 0; width: min(530px, 96%); overflow: hidden; border-radius: 42px; background: #f3f1ee; box-shadow: 0 34px 110px rgba(0, 0, 0, .35); }
-    .photo-frame img { width: 100%; aspect-ratio: 4 / 4.55; object-fit: cover; object-position: center top; background: #f3f1ee; }
-    .floating-bio { position: absolute; left: 0; bottom: 54px; z-index: 2; width: min(315px, 56%); padding: 24px 26px; border: 1px solid rgba(224, 189, 118, .34); border-radius: 30px; color: var(--cream); background: linear-gradient(135deg, rgba(7, 23, 34, .9), rgba(16, 47, 62, .72)); backdrop-filter: blur(20px); box-shadow: 0 26px 80px rgba(0, 0, 0, .28); }
-    .floating-bio p { margin: 0; color: rgba(248, 241, 229, .82); font-size: 15px; font-weight: 650; line-height: 1.58; letter-spacing: -.02em; }
-    .clinical-ribbon { position: relative; z-index: 4; padding: 0 0 78px; background: linear-gradient(180deg, var(--navy) 0 74px, var(--cream) 74px 100%); }
+    .clinical-ribbon { position: relative; z-index: 4; padding: 0 0 78px; background: var(--cream); }
     .clinical-ribbon-inner { width: var(--container); margin: 0 auto; padding: clamp(34px, 4.6vw, 62px) clamp(30px, 5vw, 76px); display: grid; grid-template-columns: minmax(190px, .48fr) minmax(0, 1.52fr); gap: clamp(28px, 5vw, 72px); align-items: center; border: 1px solid rgba(198, 154, 75, .28); border-radius: 34px; background: rgba(255, 250, 241, .98); box-shadow: 0 28px 92px rgba(7, 23, 34, .12); }
     .clinical-ribbon-inner strong { color: var(--gold); font-size: 12px; font-weight: 900; letter-spacing: .16em; line-height: 1.45; text-transform: uppercase; }
     .clinical-ribbon-inner p { margin: 0; color: var(--navy); font-family: var(--serif); font-size: clamp(28px, 3.2vw, 54px); line-height: 1.03; letter-spacing: -.045em; }
@@ -114,24 +104,11 @@
     .method-line p { margin: 14px 0 0; color: rgba(248, 241, 229, .66); line-height: 1.72; }
     .doctor-section { background: var(--cream-2); }
     .doctor-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 72px; align-items: center; }
-    .doctor-photo { position: relative; overflow: hidden; border-radius: 46px; background: var(--sand); box-shadow: 0 28px 90px rgba(7, 23, 34, .14); }
-    .doctor-photo img { width: 100%; aspect-ratio: 1 / 1.12; object-fit: contain; object-position: center center; background: #f3f1ee; }
-    .doctor-photo::after { content: ""; position: absolute; inset: 20px; border: 1px solid rgba(248, 241, 229, .68); border-radius: 32px; pointer-events: none; }
     .bio p { color: var(--muted); font-size: 17px; line-height: 1.78; }
     .credential-band { margin-top: 34px; display: grid; grid-template-columns: 145px 1fr; gap: 26px; align-items: center; padding-top: 28px; border-top: 1px solid var(--line); }
     .credential-band img { border-radius: 16px; border: 1px solid rgba(7, 23, 34, .08); }
     .credential-band strong { display: block; color: var(--navy); font-size: 14px; font-weight: 900; }
     .credential-band span { display: block; margin-top: 7px; color: var(--muted); font-size: 14px; line-height: 1.6; }
-    .journey { background: var(--sand); }
-    .journey-box { overflow: hidden; border-radius: 48px; background: var(--cream-2); box-shadow: 0 28px 90px rgba(7, 23, 34, .1); }
-    .journey-head { padding: clamp(36px, 6vw, 76px); display: grid; grid-template-columns: .9fr 1.1fr; gap: 50px; align-items: end; border-bottom: 1px solid var(--line); }
-    .journey-head p { margin: 0; color: var(--muted); font-family: var(--serif); font-size: clamp(25px, 2.6vw, 44px); line-height: 1.08; letter-spacing: -.04em; }
-    .journey-steps { display: grid; grid-template-columns: repeat(4, 1fr); }
-    .journey-step { min-height: 286px; padding: 34px; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid var(--line); }
-    .journey-step:last-child { border-right: 0; }
-    .journey-step span { color: var(--gold); font-size: 12px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
-    .journey-step h3 { color: var(--navy); font-size: clamp(28px, 3vw, 45px); line-height: .95; letter-spacing: -.045em; }
-    .journey-step p { margin: 14px 0 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
     .reviews-grid { display: grid; grid-template-columns: .68fr 1.32fr; gap: 74px; align-items: start; }
     .score { position: sticky; top: 126px; }
     .score-number { color: var(--navy); font-family: var(--serif); font-size: clamp(90px, 11vw, 170px); line-height: .78; letter-spacing: -.06em; }
@@ -193,24 +170,8 @@
     .faq-item { border-bottom: 1px solid var(--line); }
     .faq-question { width: 100%; padding: 28px 0; display: grid; grid-template-columns: 1fr auto; gap: 22px; align-items: center; border: 0; cursor: pointer; color: var(--navy); background: transparent; text-align: left; font-family: var(--serif); font-size: clamp(25px, 2.6vw, 42px); line-height: 1; letter-spacing: -.04em; }
     .faq-question i { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; font-family: var(--sans); font-style: normal; font-size: 19px; transition: transform .25s var(--ease); }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s var(--ease); }
+    .faq-answer { max-height: none; }
     .faq-answer p { max-width: 750px; margin: 0 0 30px; color: var(--muted); line-height: 1.72; }
-    .faq-item.open .faq-answer { max-height: 180px; }
-    .faq-item.open .faq-question i { transform: rotate(45deg); }
-    .booking { position: relative; overflow: hidden; padding: 118px 0; color: var(--cream); background: radial-gradient(circle at 84% 16%, rgba(198, 154, 75, .2), transparent 25vw), linear-gradient(135deg, #06131d, var(--navy)); }
-    .booking-grid { width: var(--container); margin: 0 auto; display: grid; grid-template-columns: 1fr .84fr; gap: 64px; align-items: end; }
-    .booking h2 { max-width: 780px; color: var(--cream); }
-    .booking p { max-width: 620px; color: rgba(248, 241, 229, .7); font-size: 18px; line-height: 1.7; }
-    .form { padding: 30px; border: 1px solid rgba(224, 189, 118, .38); border-radius: 36px; background: rgba(255, 250, 241, .96); box-shadow: 0 26px 80px rgba(0, 0, 0, .18); }
-    .form label { display: block; margin: 0 0 8px; color: var(--gold); font-size: 11px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
-    .form input, .form select, .form textarea { width: 100%; min-height: 52px; margin-bottom: 14px; padding: 13px 14px; border: 1px solid rgba(7, 23, 34, .14); border-radius: 16px; outline: none; color: var(--ink); background: #fff; box-shadow: inset 0 1px 0 rgba(7, 23, 34, .03); }
-    .form input:focus, .form select:focus, .form textarea:focus { border-color: rgba(198, 154, 75, .62); box-shadow: 0 0 0 4px rgba(198, 154, 75, .12); }
-    .form input::placeholder, .form textarea::placeholder { color: rgba(18, 26, 31, .4); }
-    .form select { color-scheme: light; }
-    .form select option { color: var(--ink); background: #fff; }
-    .form textarea { min-height: 110px; resize: vertical; }
-    .form .btn { width: 100%; margin-top: 6px; }
-    .note { margin: 14px 0 0; color: rgba(18, 26, 31, .54); font-size: 12px; line-height: 1.55; }
     .footer { padding: 32px 0; color: rgba(248, 241, 229, .58); background: #06131d; }
     .footer-inner { width: var(--container); margin: 0 auto; display: flex; justify-content: space-between; gap: 20px; font-size: 12px; line-height: 1.5; } [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .72s ease, transform .72s var(--ease); } [data-reveal].visible { opacity: 1; transform: translateY(0); }
     @media (max-width: 1050px) { .header { grid-template-columns: auto auto; justify-content: space-between; }
@@ -223,12 +184,7 @@
     .header.open .menu span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
     .header.open .menu span:nth-child(2) { opacity: 0; }
     .header.open .menu span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
-    .hero-inner, .split, .care-layout, .method-grid, .doctor-grid, .journey-head, .reviews-grid, .location-grid, .booking-grid { grid-template-columns: 1fr; }
-    .hero { padding-top: 122px; }
-    .hero-media { min-height: auto; margin-top: 34px; display: grid; }
-    .photo-frame { position: relative; right: auto; bottom: auto; justify-self: center; width: min(560px, 100%); }
-    .photo-frame img { object-position: center top; }
-    .floating-bio { left: 24px; bottom: 28px; }
+    .split, .care-layout, .method-grid, .doctor-grid, .reviews-grid, .location-grid { grid-template-columns: 1fr; }
     .clinical-ribbon { padding-bottom: 66px; }
     .clinical-ribbon-inner { grid-template-columns: 1fr; gap: 18px; border-radius: 30px; }
     .sticky, .care-image, .score { position: relative; top: auto; }
@@ -239,28 +195,18 @@
     .pediatric-media { min-height: 540px; order: -1; }
     .pediatric-photo { width: min(520px, 100%); }
     .pediatric-float.one, .pediatric-float.two { left: auto; right: auto; transform: none; }
-    .journey-steps { grid-template-columns: 1fr 1fr; }
-    .journey-step:nth-child(2) { border-right: 0; }
     .partner-card { grid-template-columns: 170px 1fr; }
     .partner-photo { width: 170px; }
     .partner-contact { grid-column: 2; justify-items: start; }
-    .journey-step:nth-child(1), .journey-step:nth-child(2) { border-bottom: 1px solid var(--line); } }
+    }
     @media (max-width: 680px) { :root { --container: min(100vw - 26px, 1180px); }
     .header { top: 12px; min-height: 60px; padding-left: 12px; }
     .brand-icon { width: 38px; height: 38px; }
     .brand-copy strong { font-size: 14px; }
     .brand-copy span { font-size: 9px; } h1 { font-size: clamp(50px, 16vw, 76px); } h2 { font-size: clamp(42px, 13vw, 68px); }
-    .hero { min-height: auto; }
-    .hero-actions, .location-actions { flex-direction: column; }
+    .location-actions { flex-direction: column; }
     .btn { width: 100%; }
-    .hero-proof { grid-template-columns: 1fr; }
-    .hero-proof div { padding: 18px 0; border-bottom: 1px solid var(--line-light); }
-    .hero-media { min-height: auto; margin-top: 30px; }
-    .photo-frame { width: 100%; border-radius: 32px; }
-    .photo-frame img { aspect-ratio: 4 / 4.65; object-position: center top; }
-    .floating-bio { position: relative; left: auto; bottom: auto; width: calc(100% - 28px); margin: -42px auto 0; padding: 20px 22px; border-radius: 24px; }
-    .floating-bio p { font-size: 14px; }
-    .clinical-ribbon { padding: 0 0 50px; background: linear-gradient(180deg, var(--navy) 0 48px, var(--cream) 48px 100%); }
+    .clinical-ribbon { padding: 0 0 50px; background: var(--cream); }
     .clinical-ribbon-inner { padding: 26px 22px; border-radius: 26px; }
     .clinical-ribbon-inner p { font-size: clamp(26px, 8vw, 38px); }
     .section { padding: 84px 0; }
@@ -276,33 +222,26 @@
     .pediatric-float.one, .pediatric-float.two { left: auto; right: auto; top: auto; bottom: auto; transform: none; }
     .pediatric-side { gap: 0; }
     .pediatric-card { padding: 22px 0; }
-    .journey-box { border-radius: 34px; }
-    .journey-steps { grid-template-columns: 1fr; }
-    .journey-step { min-height: auto; gap: 34px; border-right: 0; border-bottom: 1px solid var(--line); }
-    .journey-step:last-child { border-bottom: 0; }
     .location-main, .location-details { border-radius: 34px; }
     .partner-card { grid-template-columns: 1fr; justify-items: start; border-radius: 34px; }
     .partner-photo { width: min(180px, 58vw); }
     .partner-services { grid-template-columns: 1fr; }
     .partner-contact { width: 100%; justify-items: start; }
     .partner-contact .btn { width: 100%; }
-    .booking { padding: 84px 0; }
     .footer-inner { flex-direction: column; } } 
     body { font-size: 15px; }
     h1 { font-size: clamp(46px, 6.4vw, 92px); line-height: .9; }
     h2 { font-size: clamp(38px, 4.8vw, 74px); line-height: .94; }
-    .hero-text, .lead, .pediatric-intro, .booking p { font-size: clamp(15px, 1.08vw, 17px); line-height: 1.68; }
+    .lead, .pediatric-intro { font-size: clamp(15px, 1.08vw, 17px); line-height: 1.68; }
     .clinical-ribbon-inner p { font-size: clamp(25px, 2.7vw, 44px); }
     .story-block strong { font-size: clamp(34px, 3.8vw, 60px); line-height: .98; }
     .story-block p, .bio p { font-size: 15.5px; line-height: 1.74; }
     .care-caption b { font-size: clamp(30px, 3.2vw, 50px); line-height: .98; }
-    .care-caption span, .clinical-row p, .pediatric-card p, .method-line p, .journey-step p, .score p, .location-main p, .faq-answer p { font-size: 15px; line-height: 1.68; }
+    .care-caption span, .clinical-row p, .pediatric-card p, .method-line p, .score p, .location-main p, .faq-answer p { font-size: 15px; line-height: 1.68; }
     .clinical-row h3 { font-size: clamp(27px, 2.55vw, 42px); line-height: 1; }
     .pediatric-card h3 { font-size: clamp(25px, 2.2vw, 36px); line-height: 1; }
     .method-line span { font-size: clamp(38px, 4vw, 64px); }
     .method-line h3 { font-size: clamp(28px, 2.65vw, 44px); line-height: .98; }
-    .journey-head p { font-size: clamp(22px, 2.1vw, 34px); line-height: 1.16; }
-    .journey-step h3 { font-size: clamp(25px, 2.35vw, 36px); line-height: 1; }
     .score-number { font-size: clamp(72px, 8.8vw, 132px); }
     .quote p { font-size: clamp(23px, 2.35vw, 36px); line-height: 1.12; }
     .faq-question { font-size: clamp(23px, 2.2vw, 34px); line-height: 1.08; }
@@ -590,11 +529,17 @@
       }
     }
 </style>
+<link rel="stylesheet" href="assets/styles/integrative-care.css?v=3" />
+<link rel="stylesheet" href="assets/styles/hero-consultorio.css?v=2" />
+<link rel="stylesheet" href="assets/styles/specialist-booking.css?v=4" />
+<link rel="stylesheet" href="assets/styles/ui-refinement.css?v=2" />
+<link rel="stylesheet" href="assets/styles/mobile-hero-contact.css?v=2" />
+<noscript><style>[data-reveal], .pediatric-card { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
 <div class="page">
 <header class="header" id="header">
-<a class="brand" href="#inicio" aria-label="Dr. Samuel Henrique">
+<a class="brand" href="#inicio" aria-label="Dr. Samuel Henrique — Osteopatia">
 <span class="brand-icon">
 <img src="LOGO02.jpeg" alt="" />
 </span>
@@ -603,54 +548,54 @@
 <span>Osteopatia</span>
 </span>
 </a>
-<nav class="nav" aria-label="Navegação principal">
+<nav class="nav" id="main-navigation" aria-label="Navegação principal">
 <a href="#origem">Origem da dor</a>
-<a href="#tratamentos">Tratamentos</a>
-<a href="#pediatrica">Pediátrica</a>
-<a href="#metodo">Método</a>
+<details class="nav-services">
+  <summary>Atendimentos</summary>
+  <div class="services-panel">
+    <a href="#tratamentos">Osteopatia</a>
+    <a href="#pediatrica">Osteopatia pediátrica</a>
+    <a href="#ortomolecular">Avaliação ortomolecular</a>
+    <a href="#hipnose-clinica">Hipnose Clínica</a>
+  </div>
+</details>
+<a href="#metodo">Como funciona</a>
 <a href="#especialista">Especialista</a>
 <a href="#contato">Contato</a>
+<a class="btn btn-gold nav-booking" href="#agendamento">Agendar avaliação</a>
 </nav>
 <a class="btn btn-gold" href="#agendamento">Agendar avaliação</a>
-<button class="menu" id="menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+<button class="menu" id="menu" aria-controls="main-navigation" type="button" aria-label="Abrir menu" aria-expanded="false">
 <span></span><span></span><span></span>
 </button>
 </header>
 <main id="inicio">
-<section class="hero">
-<div class="hero-inner">
-<div data-reveal>
-<span class="eyebrow">Osteopatia Integrativa em Maringá</span>
-<h1>Não trate apenas onde dói. Entenda de onde a dor <span>vem.</span></h1>
-<p class="hero-text"> Atendimento individual com avaliação global para dores persistentes, coluna, mobilidade, compensações e queixas que não se resolvem apenas com tratamentos locais. </p>
-<div class="hero-actions">
-<a class="btn btn-gold" href="#agendamento">Quero marcar uma avaliação</a>
-<a class="btn btn-light" href="#metodo">Como funciona a consulta</a>
-</div>
-<div class="hero-proof">
-<div>
-<b>7 anos</b>
-<span>Atuação clínica</span>
-</div>
-<div>
-<b>CREFITO</b>
-<span>293863-F</span>
-</div>
-<div>
-<b>5,0</b>
-<span>Avaliações públicas</span>
-</div>
-</div>
-</div>
-<div class="hero-media" data-reveal>
-<figure class="photo-frame">
-<img src="DR_SAMUEL_HOME.png" alt="Dr. Samuel Henrique" />
-</figure>
-<aside class="floating-bio">
-<p> Fisioterapeuta, osteopata e professor universitário com abordagem clínica, manual e integrativa. </p>
-</aside>
-</div>
-</div>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-backdrop">
+    <img class="hero-image" src="hero-consultorio.png" width="3840" height="1706" fetchpriority="high" decoding="async" alt="Dr. Samuel Henrique em um consultório com iluminação natural." />
+  </div>
+  <div class="hero-inner">
+    <div class="hero-copy" data-reveal>
+      <span class="eyebrow">Osteopatia Integrativa em Maringá</span>
+      <h1 id="hero-title"><span class="hero-desktop-title">Não trate apenas<br class="hero-break" /> onde dói. Entenda<br class="hero-break" /> de onde a dor <span class="hero-emphasis">vem.</span></span><span class="hero-mobile-title">Não trate<br />apenas onde dói.</span></h1>
+      <p class="hero-text hero-desktop-text">Atendimento individual com avaliação global para dores persistentes, coluna, mobilidade, compensações e queixas que não se resolvem apenas com tratamentos locais.</p>
+      <p class="hero-text hero-mobile-text">Uma avaliação para entender<br />de onde a sua dor vem.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#agendamento">Agendar avaliação</a>
+        <a class="btn btn-outline" href="#metodo">Como funciona a consulta</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="hero-credentials" aria-label="Experiência e formação profissional">
+  <div class="container hero-credentials-inner">
+    <div class="hero-proof">
+      <div><b>7 anos</b><span>Atuação clínica</span></div>
+      <div><b>CREFITO</b><span>293863-F</span></div>
+      <div><b>5,0</b><span>Avaliações públicas</span></div>
+    </div>
+    <p class="hero-bio">Fisioterapeuta, osteopata e professor universitário com abordagem clínica, manual e integrativa.</p>
+  </div>
 </section>
 <section class="clinical-ribbon" aria-label="Consulta com raciocínio clínico">
 <div class="clinical-ribbon-inner">
@@ -662,7 +607,7 @@
 <div class="container split">
 <div class="sticky" data-reveal>
 <span class="eyebrow">Origem da dor</span>
-<h2>A consulta não começa na maca. Começa na sua história.</h2>
+<h2>A consulta começa na sua história.</h2>
 </div>
 <div class="story-block" data-reveal>
 <strong> Dores persistentes raramente são apenas um ponto isolado do corpo. </strong>
@@ -718,6 +663,7 @@
 </div>
 </article>
 </div>
+<a class="btn btn-navy service-booking" href="#agendamento" data-booking-service="osteopatia">Agendar avaliação</a>
 </div>
 </div>
 </section>
@@ -763,12 +709,15 @@
 </article>
 </div>
 </div>
+<div class="container pediatric-action">
+  <a class="btn btn-navy" href="#agendamento" data-booking-service="pediatrica">Agendar avaliação</a>
+</div>
 </section>
 <section class="section dark-section" id="metodo">
 <div class="container method-grid">
 <div class="sticky" data-reveal>
-<span class="eyebrow">Método</span>
-<h2>Uma experiência de cuidado desenhada para entender antes de intervir.</h2>
+<span class="eyebrow">Como funciona a consulta</span>
+<h2>Entender antes de intervir.</h2>
 <p class="lead"> O tratamento não segue uma sequência pronta de manobras. A conduta nasce da escuta, da avaliação manual e da resposta individual de cada paciente. </p>
 </div>
 <div class="method-lines">
@@ -776,7 +725,7 @@
 <span>01</span>
 <div>
 <h3>Escuta clínica</h3>
-<p> O primeiro passo é entender sua queixa, histórico, rotina, exames, tratamentos anteriores e objetivos. </p>
+<p> Conversamos sobre sua queixa, quando começou, o que piora ou melhora, sua rotina, exames e tratamentos anteriores. </p>
 </div>
 </article>
 <article class="method-line" data-reveal>
@@ -797,7 +746,7 @@
 <span>04</span>
 <div>
 <h3>Próximos passos</h3>
-<p> O paciente recebe orientações claras sobre evolução, retorno e sinais importantes para acompanhar. </p>
+<p> Você recebe orientações sobre o plano e o retorno. A evolução é acompanhada por função, mobilidade, recorrência e segurança. </p>
 </div>
 </article>
 </div>
@@ -806,11 +755,11 @@
 <section class="section doctor-section" id="especialista">
 <div class="container doctor-grid">
 <figure class="doctor-photo" data-reveal>
-<img src="DR_SAMUEL.jpeg.jpg" alt="Dr. Samuel Henrique" />
+<img src="drsamuel.png" width="1122" height="1402" loading="lazy" decoding="async" alt="Dr. Samuel Henrique" />
 </figure>
 <div class="bio" data-reveal>
 <span class="eyebrow">Especialista</span>
-<h2>Autoridade técnica com explicação simples para o paciente.</h2>
+<h2>Conheça o Dr. Samuel Henrique.</h2>
 <p> Dr. Samuel Henrique é fisioterapeuta, osteopata e professor universitário. Sua trajetória reúne atuação clínica em reabilitação, ortopedia, neurologia adulta e pediátrica, além de formação completa em Osteopatia. </p>
 <p> A proposta do atendimento é unir raciocínio clínico, toque terapêutico e comunicação clara, para que o paciente entenda o que está sendo avaliado e por que determinada conduta faz sentido. </p>
 <div class="credential-band">
@@ -823,49 +772,103 @@
 </div>
 </div>
 </section>
-<section class="section journey">
-<div class="container">
-<div class="journey-box" data-reveal>
-<div class="journey-head">
-<div>
-<span class="eyebrow">Primeira consulta</span>
-<h2>Você sai com mais clareza sobre o próprio corpo.</h2>
-</div>
-<p> Mais do que aplicar técnicas, a consulta organiza informações: onde dói, por que pode estar doendo, o que será feito e quais próximos passos fazem sentido. </p>
-</div>
-<div class="journey-steps">
-<article class="journey-step">
-<span>Escuta</span>
-<div>
-<h3>Sua história</h3>
-<p>Quando começou, como evoluiu, o que piora, o que melhora e o que já foi tentado.</p>
-</div>
-</article>
-<article class="journey-step">
-<span>Leitura</span>
-<div>
-<h3>Seu corpo</h3>
-<p>Movimento, restrições, compensações e respostas são avaliados em conjunto.</p>
-</div>
-</article>
-<article class="journey-step">
-<span>Conduta</span>
-<div>
-<h3>Seu plano</h3>
-<p>O tratamento é definido de acordo com a hipótese clínica construída na consulta.</p>
-</div>
-</article>
-<article class="journey-step">
-<span>Evolução</span>
-<div>
-<h3>Seu retorno</h3>
-<p>A melhora é acompanhada por função, mobilidade, recorrência e segurança.</p>
-</div>
-</article>
-</div>
-</div>
-</div>
+<section class="section ortho-section" id="ortomolecular" aria-labelledby="ortho-title">
+  <div class="container integrative-story">
+    <header class="integrative-heading" data-reveal>
+      <span class="eyebrow">Cuidado integrativo</span>
+      <h2 id="ortho-title">Avaliação ortomolecular.</h2>
+      <p class="integrative-intro">Sua saúde merece uma avaliação que vai além dos sintomas.</p>
+    </header>
+
+    <figure class="ortho-visual">
+      <div class="ortho-photo">
+        <img src="assets/images/biocheck-atendimento.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Imagem ilustrativa do aparelho BioCheck PRO aplicado ao punho de uma paciente, com apoio das mãos do profissional." />
+      </div>
+      <figcaption><span>BioCheck PRO</span></figcaption>
+    </figure>
+
+    <div class="integrative-chapters">
+      <article class="integrative-chapter" data-reveal>
+        <h3>Sua história vem primeiro.</h3>
+        <p>Histórico de saúde, alimentação, hábitos, sintomas e exames ajudam a compreender possíveis necessidades nutricionais.</p>
+      </article>
+
+      <article class="integrative-chapter" data-reveal>
+        <h3>Tecnologia como complemento.</h3>
+        <p>O BioCheck PRO utiliza tecnologia óptica de espectrofotometria para produzir relatórios relacionados a minerais, oligoelementos e outros parâmetros funcionais.</p>
+        <p class="ortho-procedure">No consultório, de forma rápida, não invasiva e sem coleta de sangue.</p>
+        <p class="clinical-context">Os resultados são informações complementares, interpretadas em conjunto com a avaliação clínica.</p>
+      </article>
+
+      <article class="integrative-chapter" data-reveal>
+        <h3>Suplementação individualizada.</h3>
+        <p>Alimentação, histórico clínico, medicamentos e exames laboratoriais pertinentes devem ser considerados para respeitar as necessidades de cada pessoa.</p>
+      </article>
+
+      <details class="care-disclosure ortho-disclosure">
+        <summary>Entenda a avaliação e a suplementação</summary>
+        <div class="disclosure-content">
+          <h4>Um olhar para o organismo</h4>
+          <p>Vitaminas, minerais e oligoelementos participam de processos essenciais para o funcionamento do organismo, incluindo metabolismo energético, função muscular, atividade neurológica e equilíbrio nutricional.</p>
+          <p>Na abordagem integrativa do Dr. Samuel Henrique, a avaliação ortomolecular considera o histórico de saúde, os hábitos de vida, a alimentação, os sintomas e os exames disponíveis para compreender possíveis necessidades nutricionais.</p>
+          <h4>BioCheck PRO</h4>
+          <p>O BioCheck PRO é um equipamento que utiliza tecnologia óptica de espectrofotometria e um sistema de interpretação de dados para produzir relatórios relacionados a minerais, oligoelementos e outros parâmetros funcionais.</p>
+          <p>O procedimento é rápido, não invasivo e realizado no consultório, sem necessidade de coleta de sangue.</p>
+          <h4>Cada organismo possui necessidades diferentes</h4>
+          <p>A suplementação de vitaminas e minerais deve considerar a alimentação, o histórico clínico, os medicamentos utilizados, os exames laboratoriais pertinentes e as necessidades específicas de cada pessoa.</p>
+          <p>Nosso objetivo é evitar condutas padronizadas e favorecer decisões individualizadas, seguras e fundamentadas.</p>
+        </div>
+      </details>
+
+      <div class="integrative-action" data-reveal>
+        <a class="btn btn-navy" href="#agendamento" data-booking-service="ortomolecular">Agendar avaliação <span aria-hidden="true">↗</span></a>
+        <p>Cuidamos de você por completo.</p>
+      </div>
+    </div>
+  </div>
 </section>
+
+<section class="hypnosis-section" id="hipnose-clinica" aria-labelledby="hypnosis-title">
+  <div class="container">
+    <div class="hypnosis-scene">
+      <img class="hypnosis-image" src="assets/images/hipnose-clinica.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Imagem ilustrativa de uma paciente em uma poltrona, de olhos fechados, em um ambiente de atendimento acolhedor." />
+      <header class="hypnosis-heading" data-reveal>
+        <p class="hypnosis-label">Hipnose Clínica</p>
+        <h2 id="hypnosis-title">Mente e corpo, no mesmo cuidado.</h2>
+      </header>
+    </div>
+
+    <div class="hypnosis-content">
+      <div class="hypnosis-brief" data-reveal>
+        <p class="hypnosis-intro">Atenção focalizada e técnicas de relaxamento como recurso complementar no manejo da dor, do estresse e do desconforto, quando indicado.</p>
+        <p class="hypnosis-reassurance">Você permanece consciente e participa do processo.</p>
+        <a class="btn btn-gold" href="#agendamento" data-booking-service="hipnose">Agendar avaliação <span aria-hidden="true">↗</span></a>
+        <p class="hypnosis-context">Os resultados variam conforme a pessoa e a condição tratada.</p>
+      </div>
+
+      <div class="hypnosis-disclosures">
+        <details class="care-disclosure">
+          <summary>Como funciona a Hipnose Clínica?</summary>
+          <div class="disclosure-content">
+            <p>A forma como percebemos a dor, lidamos com emoções e respondemos ao estresse envolve processos complexos do sistema nervoso.</p>
+            <p>A Hipnose Clínica é uma abordagem que utiliza atenção focalizada, sugestões terapêuticas e técnicas de relaxamento para trabalhar experiências e respostas individuais.</p>
+            <p>Quando adequadamente indicada, a hipnose pode ser utilizada como recurso complementar no manejo da dor, no relaxamento e no desenvolvimento de estratégias para lidar com situações de estresse e desconforto.</p>
+            <p>O atendimento é individualizado, respeitando a história, as necessidades e os objetivos de cada paciente.</p>
+            <p>Diferentemente das representações populares, a hipnose clínica não significa perder o controle da própria mente. O paciente participa ativamente da experiência, em um ambiente acolhedor, profissional e respeitoso.</p>
+          </div>
+        </details>
+        <details class="care-disclosure">
+          <summary>Como se integra à osteopatia?</summary>
+          <div class="disclosure-content">
+            <p>Em situações selecionadas, recursos de hipnose podem complementar o atendimento voltado à dor persistente, considerando a interação entre percepção, emoções, movimento e sistema nervoso.</p>
+            <p>Um cuidado que escuta sua história, compreende suas necessidades e respeita sua individualidade.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="depoimentos">
 <div class="container reviews-grid">
 <div class="score" data-reveal>
@@ -904,11 +907,14 @@
 <div class="container location-grid">
 <div class="location-main" data-reveal>
 <span class="eyebrow">Localização</span>
-<h2>Atendimento em Maringá, em região central e de fácil acesso.</h2>
+<h2>Seu atendimento em Maringá.</h2>
 <p> Consultório localizado na Zona 4. O contato principal é feito pelo WhatsApp comercial para organizar horários, disponibilidade e próximos passos. </p>
 <div class="location-actions">
 <a class="btn btn-gold" href="https://wa.me/5544991572172" target="_blank" rel="noopener noreferrer"> Chamar no WhatsApp </a>
 <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Rua%20Joaquim%20Nabuco%20841%20Zona%204%20Maring%C3%A1%20PR" target="_blank" rel="noopener noreferrer"> Abrir rota </a>
+</div>
+<div class="location-art" aria-hidden="true">
+  <img src="assets/images/coluna-osteopatia.svg" width="440" height="560" loading="lazy" decoding="async" alt="" />
 </div>
 </div>
 <aside class="location-details" data-reveal>
@@ -957,78 +963,111 @@
 <div class="container split">
 <div class="sticky" data-reveal>
 <span class="eyebrow">Dúvidas comuns</span>
-<h2>Para chegar mais preparado à consulta.</h2>
+<h2>Dúvidas antes de agendar.</h2>
 </div>
 <div class="faq-list" data-reveal>
-<article class="faq-item open">
-<button class="faq-question" type="button">
+<details class="faq-item" open>
+<summary class="faq-question">
 <span>A osteopatia trata só coluna?</span>
-<i>+</i>
-</button>
+<i aria-hidden="true">+</i>
+</summary>
 <div class="faq-answer">
 <p> Não. A osteopatia avalia o corpo como um sistema, considerando mobilidade, tecidos, vísceras, sistema nervoso e compensações. </p>
 </div>
-</article>
-<article class="faq-item">
-<button class="faq-question" type="button">
+</details>
+<details class="faq-item">
+<summary class="faq-question">
 <span>O atendimento serve para dor crônica?</span>
-<i>+</i>
-</button>
+<i aria-hidden="true">+</i>
+</summary>
 <div class="faq-answer">
 <p> Pode ser indicado para dores recorrentes ou persistentes, especialmente quando a queixa retorna mesmo após tratamentos locais. </p>
 </div>
-</article>
-<article class="faq-item">
-<button class="faq-question" type="button">
+</details>
+<details class="faq-item">
+<summary class="faq-question">
 <span>Atende bebês e crianças?</span>
-<i>+</i>
-</button>
+<i aria-hidden="true">+</i>
+</summary>
 <div class="faq-answer">
 <p> Sim. O Dr. Samuel possui formação em Osteopatia Pediátrica e realiza atendimento respeitando idade, desenvolvimento e segurança. </p>
 </div>
-</article>
-<article class="faq-item">
-<button class="faq-question" type="button">
+</details>
+<details class="faq-item">
+<summary class="faq-question">
 <span>O atendimento é particular?</span>
-<i>+</i>
-</button>
+<i aria-hidden="true">+</i>
+</summary>
 <div class="faq-answer">
 <p> O atendimento informado é particular. Para confirmar valores, horários e condições, o ideal é entrar em contato pelo WhatsApp comercial. </p>
 </div>
-</article>
+</details>
 </div>
 </div>
 </section>
-<section class="booking" id="agendamento">
-<div class="booking-grid">
-<div data-reveal>
-<span class="eyebrow">Agendamento</span>
-<h2>Comece contando o que você sente.</h2>
-<p> Preencha os dados e o site abrirá uma mensagem organizada no WhatsApp. O envio não substitui avaliação clínica presencial. </p>
-</div>
-<form class="form" id="bookingForm" data-reveal>
-<label for="name">Nome</label>
-<input id="name" name="name" autocomplete="name" required placeholder="Seu nome" />
-<label for="phone">WhatsApp</label>
-<input id="phone" name="phone" autocomplete="tel" required placeholder="(00) 00000-0000" />
-<label for="pain">Principal queixa</label>
-<select id="pain" name="pain" required>
-<option value="">Selecione uma opção</option>
-<option>Dor lombar</option>
-<option>Dor cervical</option>
-<option>Dor crônica ou recorrente</option>
-<option>Postura e mobilidade</option>
-<option>Osteopatia pediátrica</option>
-<option>Outro motivo</option>
-</select>
-<label for="time">Há quanto tempo?</label>
-<input id="time" name="time" required placeholder="Ex: 3 semanas, 6 meses, anos..." />
-<label for="message">Observação</label>
-<textarea id="message" name="message" placeholder="Conte o que piora, o que melhora e se já fez algum tratamento."></textarea>
-<button class="btn btn-gold" type="submit">Enviar pelo WhatsApp</button>
-<p class="note"> Seus dados serão usados apenas para organizar o primeiro contato de agendamento. </p>
-</form>
-</div>
+<section class="booking" id="agendamento" aria-labelledby="booking-title">
+  <div class="booking-backdrop" aria-hidden="true">
+    <img src="DR_SAMUEL.jpeg" width="1600" height="900" loading="lazy" decoding="async" alt="" />
+  </div>
+  <div class="booking-layout">
+    <header class="booking-heading" data-reveal>
+      <div class="booking-intro">
+        <span class="eyebrow">Agendamento</span>
+        <h2 id="booking-title">Agende sua avaliação.</h2>
+      </div>
+    </header>
+    <form class="form" id="bookingForm" data-reveal>
+      <div class="form-fields">
+        <div class="form-field form-field-wide">
+          <label for="service">Atendimento</label>
+          <select id="service" name="service" required>
+            <option value="">Selecione o atendimento</option>
+            <option value="osteopatia">Osteopatia</option>
+            <option value="pediatrica">Osteopatia pediátrica</option>
+            <option value="ortomolecular">Avaliação ortomolecular</option>
+            <option value="hipnose">Hipnose Clínica</option>
+            <option value="orientacao">Ainda não sei qual escolher</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="name">Nome</label>
+          <input id="name" name="name" autocomplete="name" required placeholder="Seu nome" />
+        </div>
+        <div class="form-field">
+          <label for="phone">WhatsApp <span>(opcional)</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" />
+        </div>
+        <fieldset class="clinical-fields form-field-wide" id="clinicalFields">
+          <legend>Sobre a queixa <span>(opcional)</span></legend>
+          <div class="clinical-fields-grid">
+            <div class="form-field">
+              <label for="pain">Principal queixa</label>
+              <select id="pain" name="pain">
+                <option value="">Selecione, se desejar</option>
+                <option>Dor lombar</option>
+                <option>Dor cervical</option>
+                <option>Dor crônica ou recorrente</option>
+                <option>Postura e mobilidade</option>
+                <option>Queixa pediátrica</option>
+                <option>Outro motivo</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="time">Há quanto tempo?</label>
+              <input id="time" name="time" placeholder="Ex.: 3 semanas" />
+            </div>
+          </div>
+        </fieldset>
+        <div class="form-field form-field-wide">
+          <label for="message">Observação <span>(opcional)</span></label>
+          <textarea id="message" name="message" placeholder="Conte o que gostaria de conversar na avaliação."></textarea>
+        </div>
+      </div>
+      <button class="btn btn-gold" type="submit">Continuar no WhatsApp</button>
+      <p class="note">Você revisa a mensagem antes de enviar. Este contato não substitui a avaliação clínica.</p>
+      <p class="note">Seus dados serão usados apenas para organizar o primeiro contato de agendamento.</p>
+    </form>
+  </div>
 </section>
 </main>
 <footer class="footer">
@@ -1038,40 +1077,9 @@
 </div>
 </footer>
 </div>
-<script>
- const header = document.querySelector("#header");
-    const menu = document.querySelector("#menu");
-    function closeMenu() { header.classList.remove("open");
-    menu.setAttribute("aria-expanded", "false");
-    document.body.style.overflow = ""; } menu.addEventListener("click", () => { const isOpen = header.classList.toggle("open");
-    menu.setAttribute("aria-expanded", String(isOpen));
-    document.body.style.overflow = isOpen ? "hidden" : ""; });
-    document.querySelectorAll(".nav a, .brand").forEach((link) => { link.addEventListener("click", closeMenu); });
-    window.addEventListener("resize", () => { if (window.innerWidth > 1050) closeMenu(); });
-    const revealItems = document.querySelectorAll("[data-reveal]");
-    const observer = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }); }, { threshold: 0.12 });
-    revealItems.forEach((item) => observer.observe(item));
-    const pediatricSection = document.querySelector("[data-pediatric]");
-    const pediatricObserver = pediatricSection ? new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) pediatricSection.classList.add("visible"); }); }, { threshold: 0.28 }) : null;
-    if (pediatricObserver) pediatricObserver.observe(pediatricSection);
-    function updatePediatricScroll() {
-      if (!pediatricSection) return;
-      const rect = pediatricSection.getBoundingClientRect();
-      const range = window.innerHeight + rect.height;
-      const progress = Math.min(1, Math.max(0, (window.innerHeight - rect.top) / range));
-      pediatricSection.style.setProperty("--pediatric-photo-y", `${(progress - .5) * -34}px`);
-      pediatricSection.style.setProperty("--pediatric-photo-scale", `${.94 + progress * .055}`);
-      pediatricSection.style.setProperty("--pediatric-orbit-scale", `${.9 + progress * .18}`);
-    }
-    updatePediatricScroll();
-    window.addEventListener("scroll", updatePediatricScroll, { passive: true });
-    window.addEventListener("resize", updatePediatricScroll);
-    document.querySelectorAll(".faq-question").forEach((button) => { button.addEventListener("click", () => { button.closest(".faq-item").classList.toggle("open"); }); });
-    document.querySelector("#bookingForm").addEventListener("submit", (event) => { event.preventDefault();
-    const form = event.currentTarget; if (!form.checkValidity()) { form.reportValidity(); return; } const data = new FormData(form);
-    const text = [ "Olá, Dr. Samuel Henrique. Gostaria de agendar uma avaliação.", "", `Nome: ${data.get("name")}`, `WhatsApp: ${data.get("phone")}`, `Principal queixa: ${data.get("pain")}`, `Há quanto tempo: ${data.get("time")}`, `Observação: ${data.get("message") || "Sem observações adicionais."}` ].join("\n");
-    const url = `https://wa.me/5544991572172?text=${encodeURIComponent(text)}`;
-    window.open(url, "_blank", "noopener,noreferrer"); }); 
-</script>
+<a class="whatsapp-float" href="https://wa.me/5544991572172" target="_blank" rel="noopener noreferrer" aria-label="Conversar com o Dr. Samuel pelo WhatsApp" title="Conversar pelo WhatsApp">
+  <img src="whatsapp.svg" width="32" height="32" alt="" />
+</a>
+<script src="assets/scripts/site.js?v=1" defer></script>
 </body>
 </html>
